@@ -1,0 +1,11 @@
+<?php
+
+/*
+Add this block to config/services.php:
+
+'evolution' => [
+    'url' => env('EVOLUTION_API_URL'),
+    'key' => env('EVOLUTION_API_KEY'),
+    'instance' => env('EVOLUTION_INSTANCE', 'central-seduc'),
+],
+*/
